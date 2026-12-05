@@ -1,0 +1,22 @@
+# Cantata workspace: synthetic blood-panel analysis (educational, NOT MEDICAL ADVICE)
+# Copyright 2026 Roy Woods
+# Format: Glyph:TOOLBOX:ONAME:ID:X:Y:VARS:COMMAND  /  Connection:OUT_ID:PORT:IN_ID:PORT
+#GlyphBegin
+Glyph:LABS:lsource:1:40:160::lsource
+Glyph:LABS:lderived:2:220:160::lderived
+Glyph:LABS:lflag:3:400:160::lflag -margin 0.1
+Glyph:LABS:ldelta:4:580:100::ldelta -steady 2
+Glyph:LABS:lsummary:5:760:160::lsummary
+Glyph:LABS:lchart:6:940:160::lchart -maxlen 2000
+#GlyphEnd
+#ConnectionBegin
+Connection:1:o:2:i
+Connection:2:o:3:i
+Connection:3:o:4:flags
+Connection:3:o:5:flags
+Connection:4:o:5:deltas
+Connection:2:o:6:visit
+Connection:3:o:6:flags
+Connection:4:o:6:deltas
+Connection:5:o:6:summary
+#ConnectionEnd

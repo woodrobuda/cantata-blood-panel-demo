@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- Copyright 2026 Roy Woods. Apache-2.0 -->
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synthetic blood panel demo - not medical advice</title>
+<link rel="stylesheet" href="/style.css"></head>
+<body>
+<div class="banner" role="note"><strong>NOT MEDICAL ADVICE.</strong> <span id="disc"></span></div>
+<header><h1>Synthetic blood-panel demo</h1>
+<p>A Cantata glyph network compares made-up lab values with illustrative reference ranges.
+It shows where values sit relative to a range and how they moved between visits. It does not interpret them.</p>
+<div class="controls">
+<label>Patient <select id="patient"></select></label>
+<label>Visit <select id="visit"></select></label>
+</div></header>
+<main>
+<section id="summary" aria-live="polite"></section>
+<table id="panel"><thead><tr><th>Analyte</th><th>Value</th><th>Position in reference range</th><th>Status</th><th>Change vs previous</th><th>Trend across visits</th></tr></thead><tbody></tbody></table>
+<p class="legend">Bar: shaded band = reference range; marker = this visit's value. Status is always spelled out in words; colour is only a hint.</p>
+</main>
+<footer><strong>Not medical advice.</strong> Synthetic data only; reference ranges are illustrative and differ between laboratories. Apache-2.0.</footer>
+<script src="/app.js"></script>
+</body></html>

@@ -1,0 +1,25 @@
+# Copyright 2026 Roy Woods
+# SPDX-License-Identifier: Apache-2.0
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cantata-blood-panel-demo"
+version = "0.1.0"
+description = "Educational synthetic blood-panel visualisation on khoros-cantata-python glyphs. NOT MEDICAL ADVICE."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Roy Woods" }]
+requires-python = ">=3.11"
+dependencies = ["khoros-cantata-python @ git+https://github.com/woodrobuda/khoros-cantata-python.git"]
+optional-dependencies = { test = ["pytest>=8"] }
+
+[tool.setuptools]
+packages = ["blood_panel_demo"]
+
+[tool.setuptools.package-data]
+blood_panel_demo = ["data/*", "static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

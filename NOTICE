@@ -1,0 +1,14 @@
+cantata-blood-panel-demo
+Copyright 2026 Roy Woods
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+All lab values in this repository are synthetic (computer-generated, made up).
+No real patient data was used. Reference ranges are illustrative only.
+NOT MEDICAL ADVICE.
+
+This demo imports the public khoros-cantata-python library (Apache-2.0,
+https://github.com/woodrobuda/khoros-cantata-python). It does not include or
+derive from any Khoros source code. Khoros and Cantata are names associated
+with their original owners; this project is independent and not an official
+product of those owners.
