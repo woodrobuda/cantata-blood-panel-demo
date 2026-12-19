@@ -1,0 +1,23 @@
+# Copyright 2026 Roy Woods
+# SPDX-License-Identifier: Apache-2.0
+
+[package]
+name = "blood_panel_demo"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+description = "Educational synthetic blood-panel visualisation on Cantata glyphs. NOT MEDICAL ADVICE."
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true
+csv.workspace = true
+indexmap.workspace = true
+tokio.workspace = true
+axum.workspace = true
+
+[dev-dependencies]
+regex.workspace = true

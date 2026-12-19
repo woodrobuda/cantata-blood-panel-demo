@@ -1,0 +1,32 @@
+# Copyright 2026 Roy Woods
+# SPDX-License-Identifier: Apache-2.0
+
+[workspace]
+resolver = "2"
+members = [
+    "crates/blood_panel_demo",
+    "crates/blood_panel_demo-cli",
+    "crates/ai_access",
+    "crates/blood_panel_demo-ai",
+    "crates/parity",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+authors = ["Roy Woods"]
+publish = false
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+thiserror = "2"
+sha2 = "0.10"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "sync", "time", "signal"] }
+axum = { version = "0.7", features = ["json"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "blocking"] }
+clap = { version = "4", features = ["derive", "string", "error-context", "help", "usage", "std"] }
+regex = "1"
+csv = "1"
+indexmap = { version = "2", features = ["serde"] }
