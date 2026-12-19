@@ -1,0 +1,25 @@
+# Copyright 2026 Roy Woods
+# SPDX-License-Identifier: Apache-2.0
+
+[package]
+name = "blood_panel_demo-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+description = "CLI matching python -m blood_panel_demo"
+
+[features]
+default = []
+ai = ["dep:blood_panel_demo-ai"]
+
+[dependencies]
+blood_panel_demo = { path = "../blood_panel_demo" }
+clap.workspace = true
+serde_json.workspace = true
+blood_panel_demo-ai = { path = "../blood_panel_demo-ai", optional = true }
+
+[[bin]]
+name = "blood_panel_demo"
+path = "src/main.rs"

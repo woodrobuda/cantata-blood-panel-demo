@@ -63,6 +63,20 @@ python3 -m venv .venv
 .venv/bin/python -m pytest -q
 ```
 
+### Rust port
+
+Python remains the reference. The Rust workspace in `rust/` serves the same static viewer.
+
+```bash
+cargo build --manifest-path rust/Cargo.toml --release
+./rust/target/release/blood_panel_demo --no-server
+cargo test --manifest-path rust/Cargo.toml
+cargo run --manifest-path rust/Cargo.toml -p parity -- --check
+```
+
+Optional advisory AI is off by default. See `docs/USER_MANUAL.md`.
+
+
 Custom CSV format (one row per value): `patient_id,sex,visit_date,analyte,value` with `sex` of `F`/`M`,
 ISO dates, and analyte codes from `blood_panel_demo/analytes.py` (`HGB`, `K`, `GLU`, ...). Input is
 validated and size-capped; derived indices cannot be supplied.

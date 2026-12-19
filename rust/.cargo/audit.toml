@@ -1,0 +1,7 @@
+# Copyright 2026 Roy Woods
+# SPDX-License-Identifier: Apache-2.0
+#
+# cargo-audit configuration. Do not ignore a vulnerability that has a fix.
+
+[advisories]
+ignore = []
